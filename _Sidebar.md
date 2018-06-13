@@ -1,2 +1,7 @@
 * [Home](https://github.com/Hello-Meow/ModTool/wiki)
 * [Getting Started](Getting-Started)
+* [Finding Mods](Finding-Mods)
+* [Loading Mods](Loading-Mods)
+* [Setting up Restrictions](Setting-Up-Restrictions)
+* [Creating an Exporter](Creating-an-Exporter)
+* [Creating a Mod](Creating-A-Mod)
