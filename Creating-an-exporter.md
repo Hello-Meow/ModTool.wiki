@@ -1,5 +1,3 @@
-# Creating an exporter
-
 The Mod Exporter is the package modders will use to export their assets and code, so they can be used as Mods in your game.
 
 ## Creating the Mod Exporter package
