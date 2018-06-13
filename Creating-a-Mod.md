@@ -1,5 +1,3 @@
-# Creating a mod
-
 Mods are created in Unity. You can create scenes, prefabs and scripts just like you would in any other Unity project.
 
 Once you have finished creating the assets and scripts, you can export the project as a Mod. After that, they can be loaded and used in the game.
