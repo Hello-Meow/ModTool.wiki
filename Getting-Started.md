@@ -1,4 +1,4 @@
-# Setting up ModTool
+# Getting Started
 
 ModTool consists of two parts; the part that can export mods and the part that can find and load mods.
 
