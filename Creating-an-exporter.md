@@ -11,3 +11,5 @@ The package will be automatically generated and included in the game's directory
 The package will be named "productName Mod Tools.unitypackage".
 
 ![Imgur](https://i.imgur.com/WW1IH1E.png)
+
+Unity can only use Components in interdependent assemblies when all of the assemblies are placed in the same folder. Because of this, ModTool will move all API assemblies to the ModTool folder before creating the exporter.
