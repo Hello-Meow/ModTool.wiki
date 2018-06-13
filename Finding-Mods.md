@@ -1,5 +1,3 @@
-# Finding Mods
-
 ModTool will look for mods automatically. It does this by monitoring one or more directories for any added, changed or removed mods.
 
 ModTool's default search directory is the "Mods" folder inside the game's install directory. On Android, this is based on Application.persistentDataPath. It's possible to add or remove search directories.
