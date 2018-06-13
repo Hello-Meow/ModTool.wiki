@@ -1,5 +1,3 @@
-# Getting Started
-
 ModTool consists of two parts; the part that can export mods and the part that can find and load mods.
 
 The exporter is created automatically, on a per game basis. ModTool creates a Unity package containing everything that's needed to create mods for your game.
