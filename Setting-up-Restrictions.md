@@ -1,5 +1,3 @@
-# Setting up Restrictions
-
 With Restrictions you can control the use of namespaces, Types, a Type's members, or inheritance in a Mod.
 
 Restrictions can be applied to all Types, or only Types that derive from a specific Type. Restrictions can either require or prohibit something.
