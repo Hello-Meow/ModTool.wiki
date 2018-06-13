@@ -1,5 +1,3 @@
-# Loading a mod
-
 Available Mods can easily be loaded and unloaded. Loading a mod loads the Mod's Assemblies and assets so they can be used in the game.
 
 Loading Mods can be done asynchronously. Both the ModManager and Mods provide events for when mods are loaded, unloaded or when async loading has been cancelled.
