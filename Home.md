@@ -17,3 +17,7 @@ ModTool makes it easy to add mod support to your project. It enables modders to 
 - Unity can't deserialize fields of serializable types that have been loaded at runtime. This means that a Mod can't use its own serializable Types in the inspector. Serializable types that aren't loaded at runtime and are part of the game do work
 - Mods have to rely on the game's project settings. This means mods can not define their own new tags, layers and input axes. The created Mod exporter includes the game's project settings
 - Supports Unity 5.3.1 and up
+
+## Acknowledgements
+
+- [Mono.Cecil](https://github.com/jbevain/cecil) by Jb Evain
