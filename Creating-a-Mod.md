@@ -10,7 +10,7 @@ The Mod tools for the game are included as a .unitypackage file. You can import 
 
 ## Exporting a Mod
 
-To export the project as a mod, go to the game's menu and select Export Mod.
+To export the project as a mod, go to the ModTool menu and select Export Mod.
 
 Here you can give the Mod a name and other information. You can select which platforms the Mod will support and whether to include scenes and prefabs.
 
