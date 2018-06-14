@@ -5,3 +5,4 @@
 * [Setting up Restrictions](Setting-Up-Restrictions)
 * [Creating an Exporter](Creating-an-Exporter)
 * [Creating a Mod](Creating-A-Mod)
+* [Package Structure](Package-Structure)
