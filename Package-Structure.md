@@ -7,4 +7,18 @@ Modtool consists of a number of managed plugins.
 - **ModTool.Shared.Editor** includes all functionality that is shared between the exporter and the game for the Unity editor
 - **ModTool.Interface** includes functionality that mods can use to interface with the game
 
+The expected structure is as follows:
+
+```
+Assets/ModTool
+ ModTool.dll
+ ModTool.Shared.dll
+ ModTool.Interface.dll
+
+Assets/ModTool/Editor
+ ModTool.Editor.dll
+ ModTool.Shared.Editor.dll
+ ModTool.Exporting.Editor.dll
+```
+
 The projects are configured to copy the plugins to the right locations in the Example projects post build.
