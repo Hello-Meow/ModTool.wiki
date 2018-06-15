@@ -20,5 +20,5 @@ Assets/ModTool/Editor
  ModTool.Shared.Editor.dll
  ModTool.Exporting.Editor.dll
 ```
-
+The ModTool folder can be placed anywhere in a project's Assets folder.
 The projects are configured to copy the plugins to the right locations in the Example projects post build.
